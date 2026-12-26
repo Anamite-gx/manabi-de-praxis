@@ -1,0 +1,5 @@
+target/
+assets/source.zip
+location.txt
+*.pfx
+*.pem

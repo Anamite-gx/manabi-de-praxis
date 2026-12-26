@@ -1,0 +1,8 @@
+INITIAL WEB BROWSER RELEASE (a few versions old; may lack the latest features; a full build)
+
+Use this if you really need Spotify.
+1. Double-click start-manabi.bat (needs Python). It opens the page in your browser.
+2. Log in to Spotify in the same browser.
+
+This version saves its settings in your browser's own storage, usually on C:, not in ManabiData.
+Keep the launcher window open while you use it.
